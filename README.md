@@ -133,4 +133,4 @@ To make high-quality Cambridge education accessible, engaging, and personalised 
 
 ---
 
-© 2026 Nova Insight. All rights reserved.
+© Nova Insight. All rights reserved.
