@@ -1,17 +1,28 @@
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
+
+import Hero from "@/components/sections/Hero";
+import Features from "@/components/sections/Features";
+import HowItWorks from "@/components/sections/HowItWorks";
+import Subjects from "@/components/sections/Subjects";
+import Pricing from "@/components/sections/Pricing";
+import WhyChoose from "@/components/sections/WhyChoose";
+import FAQ from "@/components/sections/FAQ";
+import CTA from "@/components/sections/CTA";
+
 export default function Home() {
   return (
-    <main className="min-h-screen flex items-center justify-center">
-      <div className="text-center">
-        <h1 className="text-5xl font-bold">Nova Insight</h1>
-
-        <p className="mt-4 text-gray-600">
-          AI-Powered Personalised Learning Platform
-        </p>
-
-        <p className="mt-8 text-green-600 font-semibold">
-          ✅ Supabase Connected Successfully
-        </p>
-      </div>
+    <main className="min-h-screen">
+      <Navbar />
+      <Hero />
+      <Features />
+      <HowItWorks />
+      <Subjects />
+      <Pricing />
+      <WhyChoose />
+      <FAQ />
+      <CTA />
+      <Footer />
     </main>
   );
 }

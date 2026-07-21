@@ -15,9 +15,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "MathGenius AI — Master Cambridge Maths with AI",
+  title: "Nova Insight | AI-Powered Cambridge Learning",
   description:
-    "Learn faster with step-by-step explanations, unlimited practice questions, and an AI tutor available 24/7. Built for Cambridge Years 7–11.",
+    "Nova Insight is an AI-powered learning platform supporting Cambridge Lower Secondary and IGCSE students through personalised learning, progress tracking, and intelligent tutoring.",
 };
 
 export default function RootLayout({

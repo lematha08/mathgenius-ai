@@ -15,7 +15,7 @@ export default function Navbar() {
             <Sigma className="h-5 w-5" strokeWidth={2.5} />
           </span>
           <span className="font-display text-lg font-bold tracking-tight text-slate-900">
-            MathGenius <span className="text-[#2563EB]">AI</span>
+            Nova Insight
           </span>
         </a>
 

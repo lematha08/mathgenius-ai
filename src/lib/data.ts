@@ -6,6 +6,7 @@ import {
   FileText,
   BookOpen,
 } from "lucide-react";
+
 import type {
   NavLink,
   Feature,
@@ -18,9 +19,10 @@ import type {
 
 export const navLinks: NavLink[] = [
   { label: "Features", href: "#features" },
-  { label: "How it works", href: "#how-it-works" },
+  { label: "How It Works", href: "#how-it-works" },
+  { label: "Subjects", href: "#subjects" },
   { label: "Pricing", href: "#pricing" },
-  { label: "Reviews", href: "#testimonials" },
+  { label: "Why Nova", href: "#why-nova" },
   { label: "FAQ", href: "#faq" },
 ];
 
